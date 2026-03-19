@@ -1,0 +1,49 @@
+.footer {
+  background: linear-gradient(to right, #2a2a2a, #111);
+  color: white;
+  padding: 40px 60px;
+  text-align: center;
+}
+
+/* TOP SECTION */
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+/* LOGO */
+.footer-logo img {
+  width: 150px;
+  margin-top: -35px;
+}
+
+/* BOXES */
+.footer-box {
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* SOCIAL */
+.footer-social img {
+  width: 30px;
+  height: 30px;
+  margin: 0 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Hover effect */
+.footer-social img:hover {
+  transform: scale(1.2);
+  filter: brightness(1.3);
+}
+
+/* COPYRIGHT */
+.footer-copy {
+  font-size: 14px;
+  color: #ccc;
+}

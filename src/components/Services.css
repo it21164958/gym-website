@@ -1,0 +1,67 @@
+.services {
+  position: relative;
+  padding: 100px 20px;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  color: white;
+}
+
+.services {
+  scroll-margin-top: 100px;
+}
+
+/* Dark*/
+.services .overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  top: 0;
+  left: 0;
+}
+
+/* Title */
+.services h2 {
+  position: relative;
+  font-size: 32px;
+  margin-bottom: 50px;
+}
+
+/* Cards*/
+.service-cards {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Card */
+.service-card {
+  background-color: #0d0d0d;
+  padding: 30px;
+  border-radius: 12px;
+  width: 280px;
+  text-align: left;
+  transition: 0.3s;
+  border: 1px solid transparent;
+}
+
+/* Title inside card */
+.service-card h3 {
+  color: #d4a017;
+  margin-bottom: 15px;
+}
+
+/* Text */
+.service-card p {
+  color: #ccc;
+  line-height: 1.5;
+}
+
+/* Hover effect */
+.service-card:hover {
+  border: 1px solid #d4a017;
+  transform: translateY(-5px);
+}
